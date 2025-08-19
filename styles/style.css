@@ -1,0 +1,286 @@
+.quicksand-regular {
+  font-family: "Quicksand", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+/* Colours */
+
+.orange {
+  color: orange;
+}
+.skyblue {
+  color: skyblue;
+}
+
+/* buttons */ 
+  .btn-primary {
+    background-color: black;
+    color: white;
+    border: 2px solid black;
+    padding: 10px 20px;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 18px;
+    cursor: pointer;
+    }
+
+  .contact {
+    background-color: orange;
+    color: white;
+    border: 2px solid orange;
+    padding: 10px 20px;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 18px;
+    cursor: pointer;
+    }
+
+/* Navigation baar */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 140px;
+  padding: 20px 0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  width: 50px;
+  height: auto;
+}
+
+.nav-title{
+    font-weight: bold;
+    font-size: 32;
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-item{
+    list-style: none;
+}
+
+.nav-link-1 {
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 18px;
+  color: orange;
+}
+.nav-link-2 {
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 18px;
+  color: skyblue;
+}
+.nav-link-3 {
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 18px;
+  color: #05d4df;
+}
+.nav-link-4 {
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 18px;
+  color: #5d58ef;
+}
+
+
+nav ul li {
+    list-style: none;
+}
+
+/* Banner Styles */
+.banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 160px;
+  padding: 60px;
+  border-radius: 24px;
+  background: #f9fafb;
+}
+
+.banner-content {
+  max-width: 580px;
+}
+
+.banner-title {
+  font-weight: bold;
+  font-size: 56px;
+  margin-bottom: 20px;
+}
+
+.banner-description {
+  font-size: 18px;
+  margin-bottom: 30px;
+  color: #444;
+}
+
+.banner-hero {
+  max-width: 480px;
+}
+
+/* Curriculum */
+
+.curriculum { 
+    text-align: center; 
+    margin: 60px 120px; 
+}
+
+.section-title { 
+    font-size: 32px; 
+    font-weight: 700; 
+    margin-bottom: 40px; 
+}
+
+.cards { 
+    display: flex; 
+    gap: 20px; 
+    justify-content: center; 
+}
+
+.card {
+  flex: 1;
+  padding: 20px;
+  border-radius: 16px;
+  background: #f8fafc;
+}
+
+.card h3 { 
+    font-size: 20px; 
+    margin: 12px 0; 
+}
+
+.card a { 
+    color: orange; 
+    text-decoration: none; 
+    font-weight: 600; 
+}
+
+/* Stories */
+
+.stories { 
+    margin: 60px 120px; 
+    text-align: center; 
+}
+
+.stories-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  grid-template-rows: auto auto;
+  gap: 20px;
+}
+
+.story img { 
+    width: 100%; 
+    border-radius: 12px; 
+}
+
+.story.big { 
+    grid-row: span 2; 
+    text-align: left; 
+}
+
+.story-content { 
+    padding: 10px; 
+}
+
+.btn-view {
+  margin-top: 30px;
+  background: black;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+}
+
+/* Footer */
+.footer { 
+    background: #38bdf8; 
+    padding: 40px 120px; 
+    color: #fff; 
+}
+
+.footer-container { 
+    display: flex; 
+    justify-content: space-between; 
+}
+
+.footer-brand { 
+    max-width: 250px; 
+}
+
+.footer-links ul { 
+    list-style: none; 
+    padding: 0; 
+}
+
+.footer-links a { 
+    color: white; 
+    text-decoration: none; 
+}
+
+.footer-social .icons a img { 
+    width: 24px; 
+    margin-right: 10px; 
+}
+
+/* Responsive */
+@media(max-width: 900px) {
+  .navbar { 
+    margin: 0 20px; 
+}
+
+  .nav-menu { 
+    display: none; 
+    flex-direction: column; 
+    gap: 10px; 
+    background: white; 
+    padding: 20px; 
+}
+
+  .nav-toggle:checked ~ .nav-menu { 
+    display: flex; 
+    position: absolute; 
+    top: 70px; 
+    left: 0; 
+    right: 0; 
+}
+
+  .hamburger { 
+    display: block; 
+}
+
+  .banner { 
+    flex-direction: column; 
+    margin: 20px; 
+    text-align: center; 
+}
+
+  .cards { 
+    flex-direction: column; 
+}
+
+  .stories-grid { 
+    grid-template-columns: 1fr; 
+}
+
+  .footer-container { 
+    flex-direction: column; 
+    gap: 20px; 
+}
+}
